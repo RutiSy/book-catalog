@@ -1,0 +1,130 @@
+# phpstorm project files
+.idea
+
+# visual studio code project files
+.vscode
+
+# netbeans project files
+nbproject
+
+# zend studio for eclipse project files
+.buildpath
+.project
+.settings
+
+# windows thumbnail cache
+Thumbs.db
+
+# composer vendor dir
+/vendor
+
+# composer itself is not needed
+composer.phar
+
+# Mac DS_Store Files
+.DS_Store
+
+# phpunit itself is not needed
+phpunit.phar
+# local phpunit config
+/phpunit.xml
+
+tests/_output/*
+tests/_support/_generated
+
+#vagrant folder
+/.vagrant
+
+# Yii2 specific
+/runtime/*
+!/runtime/.gitkeep
+/web/assets/*
+/web/index-test.php
+/web/css/*.map
+/web/js/*.map
+
+# Composer
+/composer.lock
+
+# Environment files
+/config/params-local.php
+/config/db-local.php
+/.env
+/env-local.php
+
+# Logs
+*.log
+/logs/*
+
+# Debug files
+/debug/*
+*.sql
+
+# User uploads
+/uploads/*
+/web/uploads/*
+
+# Cache
+/cache/*
+/temp/*
+
+# Session files
+/sessions/*
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# OS generated files
+[Tt]humbs.db
+*.swp
+*.swo
+*~
+ehthumbs.db
+Desktop.ini
+
+# Editor files
+*.sublime-project
+*.sublime-workspace
+
+# Package files
+/node_modules/
+/bower_components/
+/npm-debug.log
+/yarn-error.log
+
+# Dependency directories
+/jspm_packages/
+
+# Optional REPL history
+.node_repl_history
+
+# IDE specific
+*.komodoproject
+.komodotools
+
+# Project specific
+# /pdf_exports/*
+# /reports/*
+# /temp_exports/*
+
+# Local development files
+docker-compose.override.yml
+docker-compose.local.yml
+
+# Test coverage
+/coverage/
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Virtual machine images
+*.vdi
+*.vbox
+*.vbox-prev
+
+/tests/
+/vagrant/
